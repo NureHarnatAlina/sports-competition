@@ -16,6 +16,8 @@ import {
   RaceParticipantSchema,
   CheckpointResult,
   CheckpointResultSchema,
+  Penalty,
+  PenaltySchema,
 } from './schemas';
 
 @Module({
@@ -34,6 +36,7 @@ import {
       { name: Checkpoint.name, schema: CheckpointSchema },
       { name: RaceParticipant.name, schema: RaceParticipantSchema },
       { name: CheckpointResult.name, schema: CheckpointResultSchema },
+      { name: Penalty.name, schema: PenaltySchema },
     ]),
   ],
   exports: [MongooseModule],

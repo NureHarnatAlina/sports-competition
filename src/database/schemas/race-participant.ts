@@ -41,6 +41,9 @@ export class RaceParticipant {
 
   @Prop({ type: Number })
   finalRank?: number | null;
+
+  @Prop({ required: true })
+  status!: string;
 }
 
 export const RaceParticipantSchema =

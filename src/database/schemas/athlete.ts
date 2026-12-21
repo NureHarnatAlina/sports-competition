@@ -19,6 +19,9 @@ export class Athlete {
 
   @Prop({ required: true })
   country!: string;
+
+  @Prop()
+  birthDate?: Date;
 }
 
 export const AthleteSchema = SchemaFactory.createForClass(Athlete);

@@ -38,7 +38,7 @@ export class CheckpointResult {
   segmentSpeedKmh?: number;
 
   @Prop()
-  rank?: number;
+  position?: number;
 
   @Prop()
   gapToLeaderMs?: number;
