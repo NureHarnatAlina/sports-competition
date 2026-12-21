@@ -3,6 +3,7 @@ import { MongooseModule } from '@nestjs/mongoose';
 import { EnvModule } from '../env/env.module';
 import { EnvService } from '../env/services';
 import { EnvKey } from '../env/enums';
+import { MigrationService } from './migration.service';
 import {
   Athlete,
   AthleteSchema,
@@ -39,6 +40,7 @@ import {
       { name: Penalty.name, schema: PenaltySchema },
     ]),
   ],
+  providers: [MigrationService],
   exports: [MongooseModule],
 })
 export class DatabaseModule {}
